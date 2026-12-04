@@ -1,0 +1,127 @@
+body {
+    text-align: center;
+    background-color: #EFE9E3;
+    font-family: "Instrument Sans", sans-serif;
+    font-weight: 500;
+}
+
+#top-bar {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+#colors {
+    border-radius: 5px;
+    font-family: "Instrument Sans", sans-serif;
+    background-color: #D9CFC7;
+    border: none;
+    transition: background-color 0.2s ease;
+    padding: 5px;
+} 
+
+#rules-btn {
+    border-radius: 5px;
+    border: none;
+    background-color: #D9CFC7;
+    padding: 5px 10px;
+    font-family: "Instrument Sans", sans-serif;
+}
+
+#re-btn {
+    border-radius: 5px;
+    border: none;
+    background-color: #F9F8F6;
+    padding: 5px 10px;
+    font-family: "Instrument Sans", sans-serif;
+    margin-top: 10px;
+}
+
+#colors option[value="yellow"] {
+    background-color: #fff8b0;
+}
+#colors option[value="green"] {
+    background-color: #d5fcd6;
+}
+#colors option[value="blue"] {
+    background-color: #c2f0ff;
+}
+#colors option[value="purple"] {
+    background-color: #d9c2f0;
+}
+#colors option[value="pink"] {
+    background-color: #ffddf4;
+}
+#colors option[value="red"] {
+    background-color: #ffc1cc;
+}
+#colors option[value="orange"] {
+    background-color: #ffe0b2;
+}
+
+#card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+#card-style {
+    background-color: #D9CFC7;
+    padding: 25px;
+    border-radius: 15px;
+    width: 85%;
+    max-width: 688px;
+}
+
+#bingo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 15px;
+    width: 90%;
+    max-width: 688px;
+    margin: 0 auto;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+.bingo-square {
+    height: 125px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #F9F8F6;
+    border-radius: 15px;
+    font-size: clamp(12px, 2vw, 16px);
+    overflow-wrap: anywhere;
+    padding: 2px;
+    transition: background-color 0.2s ease;
+}
+
+@media (max-width: 688px) {
+    #card-style {
+        padding: 15px;
+    }
+    .bingo-square {
+        height: 65px;
+        max-width: 100%;
+    }
+    #bingo-grid {
+        gap: 10px;
+        padding: 2px;
+    }
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+p {
+    font-size: 1rem;
+}
