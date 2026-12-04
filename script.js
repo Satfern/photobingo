@@ -179,7 +179,10 @@ squares.forEach((square) => {
   square.addEventListener("click", () => {
     const color = customColors[colorSelect.value];
 
-    if (!color) return; // No color selected
+    if (!color) {
+      alert("Please pick a color before playing!");
+      return;
+    }
 
     square.style.backgroundColor = color;
     square.classList.add("marked");
