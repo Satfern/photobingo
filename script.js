@@ -2,23 +2,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const bingoItems = [
         //names
-        "Amy", "Jim", "Jacob", "Elizabeth", "Emily", "Leanne", "Andy", "Chole", 
+        "Amy", "Jim", "Jacob", "Elizabeth", "Emily", "Leanne", "Andy", "Chloe", 
         "Janet", "Brianna", "Paul", "Linda", "Sam", "Mark", "Ed", "Nick", "Erin", 
         "Matt", "Nicole", "Enuma", "Linus", "Karen", "Donna", "Cody", "Maddie", "Caitlin", "Bianca", "Luke",
         "Bella", "Wayne", "Andrew", "Maxine",
         //people
-        "Ex Partner", "Ex Friend", "Random Bystander", "Someone Who Passed",
+        "Ex Partner", "Ex Friend", "Random Bystander", "Someone Who Passed", "Sam with a Rzeznik", "Rzeznik", "Burlingame",
         //places
         "Tug Hill", "Chuck E. Cheese", "Outside", "Kitchen", "Living Room", "Bathroom", "Camper", "Mini Golf", 
         "Buffalo Bills Game", "Church", "Driveway", "Pool", "Bedroom",
         //events 
         "Birthday", "Wedding", "Graduation", "Family Party", "Family Trip", "Camping", "Cousins Weekend", "Party",
         //holidays
-        "Christmas", "Holiday", "Halloween", "Easter", "New Years",
+        "Christmas", "Holiday", "Halloween", "Easter", "New Year's",
         //pets
-        "Dog", "Cat", "Nova", "Francis", "Molly", "Oscar", "Guina Pig", "Dozer", "Cow", "Pet",
+        "Dog", "Cat", "Nova", "Francis", "Molly", "Oscar", "Guinea Pig", "Dozer", "Cow", "Pet",
         //misc
-        "Playing Cards", "TV", "Trees", "Unlikley Duo", "Selfie", "Car", "Water", "Food", "Drinks",
+        "Playing Cards", "TV", "Trees", "Unlikely Duo", "Selfie", "Car", "Water", "Food", "Drinks",
         "Kayaking", "Badminton", "Free Space", "Costume", "Peace Sign", "Someone Sleeping", "Sport", "Group Photo",
         "Spider-Man Pose", "Crochet Project", "Bogos Binted", "Musical Instrument", "Free Space",
         "Football", "Cake", "House", "The Old House"
